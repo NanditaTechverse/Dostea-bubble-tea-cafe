@@ -1,0 +1,1617 @@
+
+/* DOSTEA - First CSS styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #E9E1F9;
+    color: #70566D;
+}
+
+.welcome-section {
+    background-color: #F8DDE9;
+    padding: 30px;
+    text-align: center;
+    max-width: 700px;
+    margin: 60px auto;
+    border-radius: 25px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    align-items: center;
+}
+
+/* Welcome content layout */
+
+.welcome-content {
+    flex: 1;
+    padding: 15px;
+}
+
+.mochi-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mochi-container img {
+    width: 250px;
+    height: auto;
+    object-fit: contain;
+}
+/* Heading styling */
+
+h1 {
+    color: #A64D79;
+    font-size: 40px;
+}
+
+h2 {
+    color: #8F69A8;
+}
+
+p {
+    color: #684D62;
+    font-size: 18px;
+}
+
+
+/* DOSTEA Button Styling */
+
+button {
+    background-color: #D98BB5;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #B86F98;
+}
+
+
+/* Mochi mascot styling */
+
+.mochi-container img {
+    width: 250px;
+    height: auto;
+    object-fit: contain;
+}
+
+.welcome-content h1 {
+    font-size: 42px;
+    color: #A64D79;
+    margin-bottom: 15px;
+}
+
+.welcome-content h2 {
+    font-size: 24px;
+    color: #9166A8;
+}
+
+.welcome-content p {
+    font-size: 16px;
+    color: #70566D;
+    line-height: 1.8;
+}
+
+.welcome-content button {
+    background-color: #D987B5;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.welcome-content button:hover {
+    background-color: #B96D9B;
+    transform: translateY(-3px);
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: #fff0f5;
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 3px 15px rgba(180, 100, 140, 0.08);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #a64d79;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #d77ca8;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #76516b;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d66b9d;
+}
+
+.nav-cart {
+    font-size: 23px;
+    cursor: pointer;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* OUR MENU SECTION */
+
+#menu {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #F8DDE9;
+    border-radius: 25px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#menu h2 {
+    color: #A64D79;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#menu p {
+    color: #70566D;
+    font-size: 17px;
+}
+
+/* ABOUT DOSTEA SECTION */
+
+#about {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #DCC8F0;
+    border-radius: 25px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#about h2 {
+    color: #A64D79;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#about p {
+    color: #70566D;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* CONTACT SECTION */
+
+#contact {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #F4CFE0;
+    border-radius: 25px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#contact h2 {
+    color: #A64D79;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#contact p {
+    color: #70566D;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* CART SECTION */
+
+#cart {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #E7C6DD;
+    border-radius: 25px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#cart h2 {
+    color: #A64D79;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#cart p {
+    color: #70566D;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* BERRY BLISS - DRINK VISUAL */
+
+.drink-slide {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+/* Main visual area */
+.drink-visual {
+    flex: 1;
+    min-height: 380px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Large pastel circle */
+.drink-circle {
+    width: 330px;
+    height: 330px;
+    background-color: #EFA0B5;
+    border-radius: 50%;
+    position: absolute;
+    z-index: 0;
+}
+
+/* Oversized background typography */
+.drink-background-text {
+    position: absolute;
+    font-size: 110px;
+    font-weight: 900;
+    color: #8F315F;
+    opacity: 0.35;
+    letter-spacing: 5px;
+    z-index: 2;
+    white-space: nowrap;
+    animation: berryTextFloat 5s ease-in-out infinite;
+}
+
+/* Drink information */
+.drink-details {
+    flex: 1;
+    text-align: left;
+    padding: 20px;
+}
+
+.drink-details h2 {
+    color: #A64D79;
+    font-size: 32px;
+}
+
+.drink-details p {
+    color: #70566D;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.drink-details h3 {
+    color: #A64D79;
+    font-size: 25px;
+}
+
+/* Add to Cart button */
+.add-to-cart-btn {
+    background-color: #D987B5;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #B96D9B;
+    transform: translateY(-3px);
+}
+
+
+/* MENU HEADING */
+
+.menu-section {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #F8DDE9;
+    border-radius: 30px;
+    box-sizing: border-box;
+}
+
+.menu-heading {
+    text-align: center;
+}
+
+.menu-heading h2 {
+    color: #A64D79;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.menu-heading p {
+    color: #70566D;
+    font-size: 17px;
+}
+
+/* MENU CATEGORY BUTTONS */
+
+.menu-categories {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.category-btn {
+    background-color: #E9E1F9;
+    color: #70566D;
+    border: 2px solid transparent;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.category-btn:hover {
+    background-color: #DCC8F0;
+    transform: translateY(-3px);
+}
+
+.category-btn.active {
+    background-color: #A64D79;
+    color: white;
+}
+
+/* DOSTEA - Individual Page Backgrounds */
+
+body.home-page {
+    background-color: #E9E1F9;
+}
+
+body.menu-page {
+    background-color: #F8DDE9;
+}
+
+body.about-page {
+    background-color: #E5EEDC;
+}
+
+body.contact-page {
+    background-color: #F9E6D8;
+}
+
+body.cart-page {
+    background-color: #E6E2F2;
+}
+
+
+/* =================================
+   DOSTEA HOMEPAGE - PLAYFUL HERO
+================================= */
+
+.welcome-section {
+    width: calc(100% - 80px);
+    max-width: 1200px;
+    min-height: 480px;
+    margin: 65px auto;
+    padding: 60px 70px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+
+    background-color: #F8DDE9;
+    border-radius: 35px;
+    text-align: left;
+}
+
+/* LEFT SIDE - HERO CONTENT */
+
+.welcome-content {
+    flex: 1;
+}
+
+.hero-tagline {
+    color: #9166A8;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.welcome-content h1 {
+    color: #A64D79;
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.1;
+    margin: 0 0 20px;
+}
+
+.welcome-content h1 span {
+    display: block;
+}
+
+.welcome-content h2 {
+    color: #9166A8;
+    font-size: 23px;
+    line-height: 1.4;
+    margin-bottom: 18px;
+}
+
+.welcome-content > p:not(.hero-tagline) {
+    color: #70566D;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-primary-btn,
+.hero-secondary-btn {
+    display: inline-block;
+    padding: 14px 23px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.hero-primary-btn {
+    background-color: #A64D79;
+    color: white;
+}
+
+.hero-primary-btn:hover {
+    background-color: #9166A8;
+    transform: translateY(-4px);
+}
+
+.hero-secondary-btn {
+    color: #A64D79;
+    border: 2px solid #A64D79;
+}
+
+.hero-secondary-btn:hover {
+    background-color: #A64D79;
+    color: white;
+}
+
+/* RIGHT SIDE - MOCHI */
+
+.mochi-container {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 350px;
+}
+
+.mochi-container img {
+    width: min(100%, 390px);
+    height: auto;
+    object-fit: contain;
+    animation: mochi-float 3s ease-in-out infinite;
+}
+
+.mochi-caption {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    color: #9166A8;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/* PLAYFUL DECORATIONS */
+
+.hero-decoration {
+    position: absolute;
+    color: #A64D79;
+    font-size: 35px;
+}
+
+.decoration-one {
+    top: 35px;
+    left: 15px;
+}
+
+.decoration-two {
+    top: 90px;
+    right: 20px;
+    font-size: 25px;
+}
+
+/* MOCHI FLOATING ANIMATION */
+
+@keyframes mochi-float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .welcome-section {
+        width: calc(100% - 30px);
+        padding: 35px 25px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .welcome-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .mochi-container {
+        width: 100%;
+        min-height: 280px;
+    }
+
+    .mochi-container img {
+        width: min(100%, 280px);
+    }
+
+    .mochi-caption {
+        right: 0;
+    }
+}
+
+
+/* MOCHI - HOVER INTERACTION */
+
+.mochi-container:hover img {
+    animation-duration: 1.5s;
+    filter: drop-shadow(0 8px 15px rgba(166, 77, 121, 0.25));
+}
+
+
+/* =================================
+   WHY DOSTEA - FEATURES SECTION
+================================= */
+
+.features-section {
+    max-width: 1200px;
+    width: calc(100% - 80px);
+    margin: 90px auto;
+    padding: 50px 40px;
+    box-sizing: border-box;
+}
+
+/* SECTION HEADING */
+
+.features-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.features-tagline {
+    color: #9166A8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.features-heading h2 {
+    color: #A64D79;
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.features-heading > p:last-child {
+    color: #70566D;
+    font-size: 17px;
+}
+
+/* FEATURE LAYOUT */
+
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* INDIVIDUAL FEATURE BLOCKS */
+
+.feature-item {
+    background-color: #F8DDE9;
+    padding: 35px 25px;
+    border-radius: 25px;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-10px);
+    border-color: #D98BB5;
+    box-shadow: 0 12px 25px rgba(166, 77, 121, 0.12);
+}
+
+/* FEATURE ICONS */
+
+.feature-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+    transition: 0.3s ease;
+}
+
+.feature-item:hover .feature-icon {
+    transform: scale(1.2) rotate(-8deg);
+}
+
+/* FEATURE TEXT */
+
+.feature-item h3 {
+    color: #A64D79;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.feature-item p {
+    color: #70566D;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 768px) {
+
+    .features-section {
+        width: calc(100% - 30px);
+        padding: 35px 10px;
+    }
+
+    .features-container {
+        grid-template-columns: 1fr;
+    }
+
+    .features-heading h2 {
+        font-size: 30px;
+    }
+}
+
+/* MEET MOCHI IMAGE SIZE */
+.mochi-intro-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mochi-intro-image img {
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* =================================
+   MEET MOCHI SECTION
+================================= */
+
+.mochi-intro-section {
+    max-width: 1100px;
+    width: calc(100% - 80px);
+    margin: 90px auto;
+    padding: 50px;
+    box-sizing: border-box;
+
+    background-color: #F8DDE9;
+    border-radius: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+/* =================================
+   MOCHI IMAGE
+================================= */
+
+.mochi-intro-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mochi-intro-image img {
+    width: 320px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* =================================
+   INTRODUCTION TEXT
+================================= */
+
+.mochi-intro-content {
+    flex: 1;
+}
+
+.mochi-intro-tagline {
+    color: #9166A8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.mochi-intro-content h2 {
+    color: #A64D79;
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.mochi-intro-content p {
+    color: #70566D;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.mochi-intro-content h3 {
+    color: #9166A8;
+    font-size: 19px;
+    margin-top: 25px;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 768px) {
+
+    .mochi-intro-section {
+        width: calc(100% - 30px);
+        padding: 30px 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .mochi-intro-image img {
+        width: 260px;
+    }
+
+    .mochi-intro-content h2 {
+        font-size: 28px;
+    }
+}
+
+
+/* MOCHI FLOATING ANIMATION */
+
+.mochi-intro-image img {
+    animation: mochi-wave-float 3s ease-in-out infinite;
+    filter: drop-shadow(0 10px 15px rgba(166, 77, 121, 0.15));
+}
+
+@keyframes mochi-wave-float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+/* =================================
+   FINAL INVITATION SECTION
+================================= */
+
+.invitation-section {
+    width: calc(100% - 80px);
+    max-width: 1100px;
+    margin: 90px auto;
+    padding: 65px 40px;
+    box-sizing: border-box;
+
+    background-color: #F9E6D8;
+    border-radius: 35px;
+
+    text-align: center;
+}
+
+/* SMALL TAGLINE */
+
+.invitation-tagline {
+    color: #9166A8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* MAIN HEADING */
+
+.invitation-section h2 {
+    color: #A64D79;
+    font-size: 42px;
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.invitation-section h2 span {
+    display: block;
+}
+
+/* DESCRIPTION */
+
+.invitation-description {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: #70566D;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* MENU BUTTON */
+
+.invitation-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #A64D79;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.invitation-btn:hover {
+    background-color: #9166A8;
+    transform: translateY(-5px);
+}
+
+/* DECORATIONS */
+
+.invitation-decoration {
+    margin-top: 35px;
+    color: #A64D79;
+    font-size: 25px;
+    letter-spacing: 10px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    .invitation-section {
+        width: calc(100% - 30px);
+        padding: 45px 20px;
+    }
+
+    .invitation-section h2 {
+        font-size: 30px;
+    }
+
+    .invitation-description {
+        font-size: 14px;
+    }
+}
+
+
+/* =================================
+   DOSTEA FOOTER
+================================= */
+
+.footer {
+    width: 100%;
+    padding: 45px 30px 20px;
+    box-sizing: border-box;
+    background-color: #A64D79;
+    color: white;
+    text-align: center;
+}
+
+/* BRAND NAME */
+
+.footer-brand h2 {
+    font-size: 32px;
+    margin: 0 0 8px;
+    letter-spacing: 2px;
+}
+
+.footer-brand h2 span {
+    color: #F8DDE9;
+}
+
+.footer-brand p {
+    font-size: 14px;
+    color: #F8DDE9;
+    margin-bottom: 25px;
+}
+
+/* NAVIGATION LINKS */
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #F8DDE9;
+    transform: translateY(-3px);
+}
+
+/* SOCIAL LINKS */
+
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0 35px;
+}
+
+.footer-socials a {
+    color: #F8DDE9;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* COPYRIGHT */
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 18px;
+}
+
+.footer-bottom p {
+    font-size: 12px;
+    color: #F8DDE9;
+    margin: 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .footer {
+        padding: 35px 20px 18px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+    .footer-socials {
+        gap: 18px;
+    }
+}
+
+
+/* =================================
+   MENU PAGE HEADER
+================================= */
+
+.menu-header {
+    text-align: center;
+    padding: 65px 20px 35px;
+}
+
+.menu-tagline {
+    color: #9166A8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.menu-header h1 {
+    color: #A64D79;
+    font-size: 46px;
+    margin: 15px 0;
+}
+
+.menu-header h1 span {
+    color: #9166A8;
+}
+
+.menu-header > p:last-child {
+    color: #70566D;
+    font-size: 16px;
+}
+
+/* =================================
+   MENU CATEGORY NAVIGATION
+================================= */
+
+.menu-categories {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 20px;
+    margin-bottom: 35px;
+}
+
+.category-link {
+    text-decoration: none;
+    color: #70566D;
+    background-color: white;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.category-link:hover,
+.category-link.active {
+    background-color: #A64D79;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .menu-header {
+        padding: 45px 15px 25px;
+    }
+
+    .menu-header h1 {
+        font-size: 32px;
+    }
+
+    .menu-categories {
+        gap: 10px;
+    }
+
+    .category-link {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+}
+
+
+/* =================================
+   SIGNATURE BUBBLE TEA
+================================= */
+
+.signature-section {
+    width: 100%;
+    padding: 50px 30px 70px;
+    box-sizing: border-box;
+}
+
+/* SECTION HEADING */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading > p {
+    color: #9166A8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: #A64D79;
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+.section-heading span {
+    color: #70566D;
+    font-size: 15px;
+}
+
+/* DRINK SHOWCASE LAYOUT */
+
+.drink-showcase {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* DRINK VISUAL AREA */
+
+.drink-visual {
+    flex: 1.2;
+    min-height: 430px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* LARGE PASTEL CIRCLE */
+
+.drink-circle {
+    width: 330px;
+    height: 330px;
+    background-color: #F8DDE9;
+    border-radius: 50%;
+    position: absolute;
+}
+
+/* OVERSIZED BACKGROUND TYPOGRAPHY */
+
+.drink-background-text {
+    position: absolute;
+    z-index: 1;
+    color: #8F315F;
+    opacity: 0.35;
+    font-size: 110px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    animation: berryTextFloat 5s ease-in-out infinite;
+}
+
+/* TEMPORARY DRINK PLACEHOLDER */
+
+.drink-placeholder {
+    width: 180px;
+    height: 260px;
+    background-color: #F8DDE9;
+    border: 3px solid white;
+    border-radius: 35px 35px 45px 45px;
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-8deg);
+    box-shadow: 0 15px 30px rgba(166, 77, 121, 0.15);
+}
+
+.drink-placeholder span {
+    font-size: 65px;
+}
+
+.drink-placeholder p {
+    color: #A64D79;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.drink-placeholder small {
+    color: #70566D;
+    font-size: 10px;
+}
+
+/* DRINK INFORMATION */
+
+.drink-information {
+    flex: 1;
+}
+
+.drink-number {
+    color: #9166A8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.drink-information h2 {
+    color: #A64D79;
+    font-size: 42px;
+    margin: 15px 0 5px;
+}
+
+.drink-flavour {
+    color: #9166A8;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.drink-description {
+    color: #70566D;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+.drink-price {
+    color: #A64D79;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.drink-price span {
+    color: #70566D;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+/* ADD TO CART BUTTON */
+
+.add-to-cart-btn {
+    border: none;
+    background-color: #A64D79;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #9166A8;
+    transform: translateY(-4px);
+}
+
+/* SLIDE NAVIGATION */
+
+.drink-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.slide-arrow {
+    border: none;
+    background: transparent;
+    color: #A64D79;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.slide-dots {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.slide-dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: #D8B8D1;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.slide-dot.active {
+    width: 25px;
+    border-radius: 10px;
+    background-color: #A64D79;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .signature-section {
+        padding: 35px 15px 50px;
+    }
+
+    .drink-showcase {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .drink-visual {
+        width: 100%;
+        min-height: 350px;
+    }
+
+    .drink-background-text {
+        font-size: 60px;
+    }
+
+    .drink-information {
+        text-align: center;
+    }
+
+    .drink-information h2 {
+        font-size: 34px;
+    }
+}
+
+.drink-visual .drink-circle {
+    display: block;
+    width: 330px;
+    height: 330px;
+    background: #EFA0B5;
+    border-radius: 50%;
+    position: absolute;
+    z-index: 0;
+}
+
+.drink-visual .drink-circle {
+    animation: circleFloat 4s ease-in-out infinite;
+}
+
+@keyframes circleFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes berryTextFloat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.06);
+    }
+}
+
+/* ACTIVE DRINK NAVIGATION DOT */
+
+.slide-dot {
+    transition: all 0.3s ease;
+}
+
+.slide-dot.active {
+    width: 28px;
+    border-radius: 20px;
+    background-color: #A64D79;
+}
+
+/* DOT HOVER EFFECT */
+
+.slide-dot:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.drink-image {
+    position: absolute;
+    width: 65%;
+    max-width: 380px;
+    height: auto;
+    object-fit: contain;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%) rotate(-7deg);
+
+    z-index: 3;
+    filter: drop-shadow(0 12px 12px rgba(120, 45, 85, 0.18));
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    animation: berryFloat 3s ease-in-out infinite;
+}
+.drink-image.pop {
+    animation: drinkPop 0.5s ease;
+}
+@keyframes berryFloat {
+    0%, 100% {
+        transform: translate(-50%, -50%) rotate(-5deg);
+    }
+
+    50% {
+        transform: translate(-50%, -53%) rotate(-3deg);
+    }
+}
+
+@keyframes drinkPop {
+    0% {
+        transform: translate(-50%, -50%) scale(0.85) rotate(-5deg);
+    }
+
+    100% {
+        transform: translate(-50%, -50%) scale(1) rotate(-5deg);
+    }
+}
+
+/* FRUIT TEA - DRINK VISUAL */
+
+.fruit-visual {
+    flex: 1;
+    min-height: 430px;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fruit-drink-image {
+    width: 70%;
+    max-width: 380px;
+    height: auto;
+    object-fit: contain;
+
+    position: relative;
+    z-index: 2;
+
+    filter: drop-shadow(0 12px 15px rgba(120, 45, 85, 0.2));
+
+    animation: fruitCupFloat 3s ease-in-out infinite;
+}
+
+@keyframes fruitCupFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+/* FRUIT TEA SHOWCASE LAYOUT */
+
+.fruit-tea-showcase {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 40px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* FRUIT TEA INFORMATION */
+
+.fruit-information {
+    flex: 1;
+    text-align: left;
+}
+
+.fruit-number {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #9874A8;
+    font-weight: 600;
+}
+
+.fruit-information h2 {
+    font-size: 42px;
+    color: #A94370;
+    margin: 18px 0;
+}
+
+.fruit-flavour {
+    font-size: 17px;
+    font-weight: 600;
+    color: #9874A8;
+}
+
+.fruit-description {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #76566A;
+    max-width: 420px;
+}
+
+.fruit-price {
+    font-size: 25px;
+    font-weight: 700;
+    color: #A94370;
+    margin-top: 25px;
+}
+
+.fruit-price span {
+    font-size: 13px;
+    font-weight: 400;
+    color: #76566A;
+}
+
+/* LYCHEE FLAVOUR SPLASH */
+.fruit-splash {
+    position: absolute;
+    width: 75%;
+    max-width: 340px;
+    height: 95%;
+    object-fit: contain;
+    z-index: 1;
+    opacity: 0;
+    transform: scale(0.55);
+}
+
+.fruit-splash.animate-splash {
+    animation: splashBurst 1.2s ease-out forwards;
+}
+
+@keyframes splashBurst {
+    0% {
+        transform: scale(0.55);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1.12);
+        opacity: 1;
+    }
+}
