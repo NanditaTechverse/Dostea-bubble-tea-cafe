@@ -1615,3 +1615,60 @@ body.cart-page {
         opacity: 1;
     }
 }
+
+/* FRUIT TEA NAVIGATION DOTS */
+
+.fruit-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    margin: 25px auto 40px;
+}
+
+.fruit-dot {
+    width: 10px;
+    height: 10px;
+    padding: 0;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #D9A8C2;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.fruit-dot.active {
+    width: 28px;
+    border-radius: 20px;
+    background-color: #A94F7B;
+}
+
+.fruit-dot:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* FRUIT TEA SECTION LAYOUT */
+
+.fruit-tea-section {
+    width: 100%;
+    padding: 60px 20px 40px;
+    text-align: center;
+}
+
+.fruit-tea-section > h2 {
+    font-size: 36px;
+    color: #A94370;
+    margin-bottom: 12px;
+}
+
+.fruit-tea-subtitle {
+    font-size: 16px;
+    color: #76566A;
+    margin-bottom: 35px;
+}

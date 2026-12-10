@@ -224,28 +224,133 @@ function showDrink() {
     updateNavigation();
 
 }
-// LYCHEE SPLASH ANIMATION ON SCROLL
 
 // LYCHEE SPLASH ANIMATION ON SCROLL
+
+// FRUIT TEA COLLECTION
+
+const fruitDrinks = [
+    {
+        name: "Lychee Love ♡",
+        flavour: "Lychee Iced Tea",
+        description: "A burst of juicy lychee, with a hint of tea magic. ♡",
+        price: 149,
+        cup: "./assets/lychee-love-cup.png",
+        splash: "./assets/lychee-flavour-splash.png"
+    },
+    {
+        name: "Blueberry Pop ♡",
+        flavour: "Blueberry Iced Tea",
+        description: "A berrylicious burst of blueberry goodness! 🫐",
+        price: 129,
+        cup: "./assets/blueberry-pop-cup.png",
+        splash: "./assets/blueberry-flavour-splash.png"
+    },
+    {
+        name: "Berry Blush ♡",
+        flavour: "Berry Iced Tea",
+        description: "A little berry sweetness with a refreshing twist. ♡",
+        price: 139,
+        cup: "",
+        splash: ""
+    },
+    {
+        name: "Passion Punch ♡",
+        flavour: "Passion Fruit Iced Tea",
+        description: "A tropical splash of sunshine in every sip! ♡",
+        price: 129,
+        cup: "",
+        splash: ""
+    }
+];
+
+// FRUIT TEA SHOWCASE ELEMENTS
+
+const fruitName = document.querySelector(".fruit-information h2");
+const fruitNumber = document.querySelector(".fruit-number");
+const fruitFlavour = document.querySelector(".fruit-flavour");
+const fruitDescription = document.querySelector(".fruit-description");
+const fruitPrice = document.querySelector(".fruit-price");
+
+const fruitCup = document.querySelector(".fruit-drink-image");
+const fruitSplash = document.querySelector(".fruit-splash");
+
+const fruitDots = document.querySelectorAll(".fruit-dot");
+
+let currentFruitIndex = 0;
+
+
+// DISPLAY SELECTED FRUIT TEA
+
+function showFruitDrink(index) {
+
+    const drink = fruitDrinks[index];
+
+    fruitName.textContent = drink.name;
+
+    fruitNumber.textContent =
+        `0${index + 1} / 04 · FRUIT TEA COLLECTION`;
+
+    fruitFlavour.textContent = drink.flavour;
+
+    fruitDescription.textContent = drink.description;
+
+    fruitPrice.innerHTML =
+        `₹${drink.price} <span>/ 300 ml</span>`;
+
+    fruitCup.src = drink.cup;
+    fruitSplash.src = drink.splash;
+
+    fruitDots.forEach((dot, i) => {
+        dot.classList.toggle("active", i === index);
+    });
+
+    currentFruitIndex = index;
+}
+
+// FRUIT TEA NAVIGATION
+
+fruitDots.forEach((dot, index) => {
+
+    if (!fruitDrinks[index].cup) {
+        dot.disabled = true;
+        return;
+    }
+
+    dot.addEventListener("click", function () {
+
+        showFruitDrink(index);
+
+        // Replay splash animation
+        fruitSplash.classList.remove("animate-splash");
+
+        void fruitSplash.offsetWidth;
+
+        fruitSplash.classList.add("animate-splash");
+
+    });
+
+});
+
+// FRUIT TEA SPLASH ANIMATION ON SCROLL
 
 const fruitSection = document.querySelector("#fruit-tea");
-const lycheeSplash = document.querySelector(".fruit-splash");
 
-const splashObserver = new IntersectionObserver((entries) => {
+const fruitSplashObserver = new IntersectionObserver((entries) => {
 
     entries.forEach((entry) => {
 
         if (entry.isIntersecting) {
 
-            lycheeSplash.classList.remove("animate-splash");
+            fruitSplash.classList.remove("animate-splash");
 
-            void lycheeSplash.offsetWidth;
+            void fruitSplash.offsetWidth;
 
-            lycheeSplash.classList.add("animate-splash");
+            fruitSplash.classList.add("animate-splash");
 
         } else {
 
-            lycheeSplash.classList.remove("animate-splash");
+            fruitSplash.classList.remove("animate-splash");
 
         }
 
@@ -255,4 +360,4 @@ const splashObserver = new IntersectionObserver((entries) => {
     threshold: 0.3
 });
 
-splashObserver.observe(fruitSection);
+fruitSplashObserver.observe(fruitSection);
